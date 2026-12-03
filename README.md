@@ -1,9 +1,9 @@
 # Hi, I am Shubh Yadav!
 
 ## About Me
-- B.Tech CSE Student at **K.R. Mangalam University**, Gurugram (Batch 2024–28)
+- B.Tech CSE Student at **K.R. Mangalam University**, Gurugram (Batch 2026–30)
 - Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-- Interested in: Cybersecurity
+- Interested in: AI-ML
 
 ## Technical Skills
 | Category | Technologies |
